@@ -19,7 +19,7 @@
 ##############################################################################
 {
     "name": "Timesheet: Task Billing flag",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.0.1",
     "category": "Project/Timesheets",
     "summary": "Expose project.task billing flag on analytic lines",
     "website": "https://github.com/tawasta/project",
