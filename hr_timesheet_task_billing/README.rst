@@ -8,6 +8,7 @@ Timesheet: Task Billing flag
 * Adds a stored related field **billing_enabled** to ``account.analytic.line`` (related to ``task_id.billing_enabled``)
 * Shows the flag on timesheet list and form views
 * Adds search filters for Billable / Non-billable
+* Adds the same **billing_enabled** field to the timesheet analysis report, so the report search views built on the timesheet search view load with the filters
 
 Configuration
 =============
