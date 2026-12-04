@@ -19,7 +19,7 @@ class SaleCreateLineFromTaskWizard(models.TransientModel):
     )
 
     sale_order_header_text = fields.Char(
-        related="sale_order_id.header_text", readonly=1
+        related="sale_order_id.header_text", readonly=True
     )
 
     product_id = fields.Many2one("product.product", string="Product", required=True)
