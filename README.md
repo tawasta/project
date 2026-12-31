@@ -43,6 +43,6 @@ addon | version | maintainers | summary
 [sale_project_create_sale_line_from_task](sale_project_create_sale_line_from_task/) | 17.0.1.0.0 |  | WIP
 [sale_project_project_name_from_client_order_ref](sale_project_project_name_from_client_order_ref/) | 17.0.1.0.0 |  | When project gets created from SO, get project name automatically from SO's Customer Reference field
 [sale_project_project_name_from_sale_order_line](sale_project_project_name_from_sale_order_line/) | 17.0.1.0.0 |  | When project gets created from SO, get project name automatically from sold SO line
-[sk_installation_checklist](sk_installation_checklist/) | 17.0.1.0.0 |  | Installation Checklist (Module-driven)
+[sk_installation_checklist](sk_installation_checklist/) | 17.0.1.0.1 |  | Installation Checklist (Module-driven)
 
 [//]: # (end addons)
