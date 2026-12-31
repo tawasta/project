@@ -21,7 +21,7 @@
 {
     "name": "Installation Checklist (Module-driven)",
     "summary": "Installation Checklist (Module-driven)",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.0.1",
     "category": "Project",
     "website": "https://github.com/tawasta/project",
     "author": "Futural",

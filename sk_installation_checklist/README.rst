@@ -70,6 +70,7 @@ Contributors
 ------------
 
 * Valtteri Lattu <Valtteri.Lattu@futural.fi>
+* Timo Talvitie <timo.talvitie@futural.fi>
 
 Maintainer
 ----------
